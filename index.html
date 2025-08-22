@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refugio Emocional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Refugio Emocional</h1>
+        <p>Un espacio seguro para tus emociones 💛</p>
+    </header>
+
+    <main>
+        <!-- Pantalla de registro -->
+        <section id="registro">
+            <h2>Ingresa tu número de teléfono</h2>
+            <input type="tel" id="telefono" placeholder="Ej: +56912345678">
+            <button id="entrar">Entrar</button>
+            <p id="mensaje-registro"></p>
+        </section>
+
+        <!-- Pantalla principal -->
+        <section id="principal" class="oculto">
+            <h2>¿Cómo te sientes hoy?</h2>
+            <div class="emociones-buttons">
+                <button data-emocion="Feliz">😊 Feliz</button>
+                <button data-emocion="Triste">😢 Triste</button>
+                <button data-emocion="Ansioso">😰 Ansioso</button>
+                <button data-emocion="Enojado">😡 Enojado</button>
+                <button data-emocion="Calmado">😌 Calmado</button>
+            </div>
+            <p id="emocion-seleccionada">Selecciona una emoción.</p>
+
+            <h2>Escribe tu diario</h2>
+            <textarea id="diario-texto" placeholder="Escribe cómo te sientes..."></textarea>
+            <button id="guardar-diario">Guardar</button>
+            <p id="mensaje-diario"></p>
+
+            <h2>Historial de avances</h2>
+            <div id="historial"></div>
+
+            <button id="contactar-whatsapp">Contactar vía WhatsApp</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Refugio Emocional &copy; 2025 - Gratis y seguro para todos</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
